@@ -29,7 +29,7 @@ This project implements a **binary image classification system** to distinguish 
 ### Why This Project?
 
 - ✅ **Educational**: Perfect for learning PyTorch and computer vision
-- ✅ **Production-Ready**: Complete pipeline from data to deployment
+- ✅ **End to End**: a full pipeline from data loading and augmentation through training and evaluation
 - ✅ **Well-Documented**: Extensive documentation and examples
 - ✅ **Customizable**: Easy to adapt for other classification tasks
 
